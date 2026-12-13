@@ -1,0 +1,4 @@
+interface:
+  display_name: "清大學生會設計情境"
+  short_description: "依清大學生會設計系統規劃頁面布局、表單流程、品牌圖形與資料視覺化"
+  default_prompt: "使用 $nthusa-design-patterns 為清大學生會的服務選擇合適的版型與互動方式。"

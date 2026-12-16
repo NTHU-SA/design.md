@@ -444,7 +444,7 @@ components:
 
 ### 暗色模式
 
-- 頁面、表面及其狀態、邊框、文字、形狀與頁尾改用 YAML 對應的 `-dark` token。
+- 頁面、表面及其狀態、邊框、文字、形狀與頁尾改用 YAML 對應的 `-dark` token；頁首改用[白色橫式標誌](https://static.nthusa.tw/brand/banners/white-h.png)。
 - 主按鈕保持 `primary` 底和 `on-primary` 字，hover 用 `primary-hover-dark`。連結、選取線與焦點改用 `primary-text-dark`。
 - 未指定主題時跟隨系統。若提供手動切換，保留跟隨系統的選項並記住選擇。
 
@@ -490,7 +490,7 @@ components:
 
 ### 學生會頁首
 
-預設使用[學生會官方紫色橫式標誌](https://static.nthusa.tw/brand/banners/purple-h.png)，維持原比例，替代文字為「國立清華大學學生會」。可在專案內託管同一份圖檔。
+預設使用學生會官方橫式標誌：亮色模式用[紫色橫式標誌](https://static.nthusa.tw/brand/banners/purple-h.png)，暗色模式用[白色橫式標誌](https://static.nthusa.tw/brand/banners/white-h.png)。維持原比例，替代文字為「國立清華大學學生會」，可在專案內託管這兩份圖檔。
 
 - 桌機左側依序放標誌、1px 垂直分隔線、系統名，間隔 16px。右側依需求放導覽、語言、主題與操作。
 - 窄螢幕放不下時，標誌與系統名上下排列並移除分隔線，右側保留必要控制項。
@@ -501,7 +501,14 @@ components:
 所有整頁捲動的頁面都使用完整深色頁尾，包含首頁、表單、內容頁與可整頁捲動的後台。各欄獨立捲動的滿版工作台可省略。
 
 - 使用 `footer`，暗色主題換成 `footer-bg-dark`。標題、hover 與焦點用 `text-primary-dark`，說明和連結用 `text-secondary-dark`。
-- 桌機依序為系統名稱與簡介、快速連結、追蹤我們（社群），欄寬 `2fr 1fr 1fr`，欄距 40px。底部分隔線下方放版權。
+- 桌機依序為系統名稱與簡介、快速連結、追蹤我們，欄寬 `2fr 1fr 1fr`，欄距 40px。
+- 「追蹤我們」固定包含學生會社群連結，品牌圖示使用 Simple Icons：
+  - [Facebook](https://www.facebook.com/nthusa/)
+  - [Instagram](https://www.instagram.com/nthu_sa/)
+  - [GitHub](https://github.com/NTHU-SA)
+- 底部分隔線下方放中英文版權文字：
+  - `© 2026 國立清華大學學生會`
+  - `National Tsinghua University Student Association`
 - ≤768px 時簡介跨欄、兩組連結並排，≤520px 改單欄。底部計入安全區與固定操作列高度，確保連結和版權可捲到完整可見的位置。
 
 ## Elevation & Depth
@@ -609,7 +616,7 @@ components:
 
 ### Icons
 
-同一產品用一套圓頭線性圖示，如 Lucide 或 Iconoir。預設 16px、筆畫 2px，行內次要資訊可用 14px。圖示跟隨文字色，純裝飾圖示不交給螢幕閱讀器朗讀。
+介面圖示使用 [Lucide](https://lucide.dev/)（圓頭線性，預設 16px、筆畫 2px，行內次要資訊可用 14px）；品牌與社群圖示（如 Facebook、Instagram、GitHub）使用 [Simple Icons](https://simpleicons.org/)（單色實心，尺寸與同列介面圖示對齊）。圖示跟隨文字色，純裝飾圖示不交給螢幕閱讀器朗讀。
 
 ## Accessibility
 

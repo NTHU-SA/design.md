@@ -444,7 +444,7 @@ components:
 
 ### 暗色模式
 
-- 頁面、表面及其狀態、邊框、文字、形狀與頁尾改用 YAML 對應的 `-dark` token；頁首改用[白色橫式標誌](https://static.nthusa.tw/brand/banners/white-h.png)。
+- 頁面、表面及其狀態、邊框、文字、形狀與頁尾改用 YAML 對應的 `-dark` token。頁首依[視窗寬度](#學生會頁首)選用白色標誌。
 - 主按鈕保持 `primary` 底和 `on-primary` 字，hover 用 `primary-hover-dark`。連結、選取線與焦點改用 `primary-text-dark`。
 - 未指定主題時跟隨系統。若提供手動切換，保留跟隨系統的選項並記住選擇。
 
@@ -488,12 +488,22 @@ components:
 
 完整 Hero 與物理堆疊只在明確需要時加入。功能數量和需要解釋的程度分開判斷。
 
+### 網站圖示（favicon）
+
+使用者同時開啟多個學生會服務時，應能從分頁圖示認出各項服務。每個服務選一個代表主要用途的白色圖形，例如體育問卷用跑者、帳號中心用鑰匙。底色固定用 `primary`（`#6E619C`），圖形用 `on-primary`（白色）。不要使用學生會標誌、文字或多個小圖形。
+
+優先使用正方形 SVG，在各頁的 `<head>` 以 `<link rel="icon" type="image/svg+xml" href="/favicon.svg">` 載入。在亮、暗色分頁上分別檢查 16×16px 和 32×32px 的圖示，確認縮小後仍能辨識輪廓。
+
 ### 學生會頁首
 
-預設使用學生會官方橫式標誌：亮色模式用[紫色橫式標誌](https://static.nthusa.tw/brand/banners/purple-h.png)，暗色模式用[白色橫式標誌](https://static.nthusa.tw/brand/banners/white-h.png)。維持原比例，替代文字為「國立清華大學學生會」，可在專案內託管這兩份圖檔。
+使用學生會官方標誌，維持原比例，替代文字為「國立清華大學學生會」。可在專案內託管下列圖檔。
 
-- 桌機左側依序放標誌、1px 垂直分隔線、系統名，間隔 16px。右側依需求放導覽、語言、主題與操作。
-- 窄螢幕放不下時，標誌與系統名上下排列並移除分隔線，右側保留必要控制項。
+| 視窗寬度 | 亮色模式 | 暗色模式 | 左側排列 |
+|---|---|---|---|
+| 桌機（>768px） | [紫色橫式標誌](https://static.nthusa.tw/brand/banners/purple-h.png) | [白色橫式標誌](https://static.nthusa.tw/brand/banners/white-h.png) | 橫式標誌、1px 垂直分隔線、系統名，間隔 16px |
+| 手機（≤768px） | [紫色小標誌](https://static.nthusa.tw/brand/logos/purple.png) | [白色小標誌](https://static.nthusa.tw/brand/logos/white.png) | 28px 小標誌與系統名間隔 12px，單行排列、垂直置中，省略學生會全名與分隔線 |
+
+- 右側依需求放導覽、語言、主題與操作。空間不足時先收合次要導覽，保留系統名與必要操作。以 320px 寬度檢查登入前後的頁首，確認沒有換行、截字或重疊，觸控目標至少 44×44px。
 - 頁首用 `surface` 和底部細邊框。若已用系統名作為頁面主標，內容區直接從說明或任務開始。
 
 ### 共用頁尾
